@@ -74,3 +74,4 @@ Yes. Use the Library Manager inside Kontakt to relocate the content folder, then
 Kontakt is a trademark of Native Instruments GmbH. Heavyocity and Gravity Pack 2 are trademarks of Heavyocity Media. Windows is a trademark of Microsoft Corporation. All other product names belong to their respective owners.
 
 <!-- m:6b380c0d87 -->
+
